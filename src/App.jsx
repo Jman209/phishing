@@ -4,7 +4,7 @@ import "./App.css";
 const questions = [
   { image: "/email1.jpg", correct: "legit" },
   { image: "/email2.jpg", correct: "legit" },
-  { image: "/email3.jpg", correct: "phishing" },
+  { image: "/email3.jpg", correct: "legit" },
   { image: "/email4.jpg", correct: "phishing" },
   { image: "/email5.jpg", correct: "phishing" },
   { image: "/email6.jpg", correct: "phishing" },
@@ -22,7 +22,7 @@ export default function App() {
   const [showZoom, setShowZoom] = useState(false);
   const current = questions[index];
 
- useEffect(() => {
+  useEffect(() => {
   if (!gameStarted) return;
 
   if (time === 0) {
@@ -102,17 +102,17 @@ if (!gameStarted) {
           ) : (
             <p className="game-over-try">👍 You tried 🙂</p>
           )}
-          {/* Submit Score Button */}
+          {/* Return to Questionnaire */}
           <button
-          className="submit-score-btn"
-          onClick={() =>
-            window.open (
-              "https://forms.office.com/e/qYqEq95igQ",
-              "_blank"
-            )
-          }
+          className="return-to-questionnaire-btn"
+          onClick={() => {
+            const formLink =
+              "https://forms.office.com/Pages/ResponsePage.aspx?id=U7fLnrmoG0-yBpcWknmKZyZ-lBvuXEhBnFrHJAF8_7hUREtITkw1RFlEQ083TVBIOTlIM1VTTDRVNy4u&r95fd88336da448eeaf59223794d15222=";
+            
+              window.location.href = formLink + score;
+          }}
           >
-            Submit Your Score
+            Return to Questionnaire
           </button>
 
           {/*Play Again Button */}

@@ -148,7 +148,7 @@
 .play-again-btn {
   margin-top: 30px;
   padding: 22px 64px;
-  font-size: 22px;
+  font-size: 18px;
   font-weight: bold;
   border-radius: 18px;
   border: none;
@@ -206,10 +206,10 @@
 }
 
 
-.submit-score-btn {
-  margin-top: 20px;
+.return-to-questionnaire-btn {
+  margin-top: 13px;
   padding: 18px 60px;
-  font-size: 20px;
+  font-size: 27px;
   font-weight: bold;
   border-radius: 18px;
   border: none;
@@ -217,11 +217,11 @@
   color: white;
   background: linear-gradient(135deg, #22c55e, #16a34a);
 }
-.submit-score-btn:hover {
+.return-to-questionnaire-btn:hover {
   transform: translateY(-3px);
   box-shadow: 0 14px 36px rgba(8, 161, 67, 0.5);
 }
-.submit-score-btn:hover {
+.return-to-questionnaire-btn:hover {
   opacity: 0.9;
 }
 .top-bar {
